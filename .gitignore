@@ -1,0 +1,39 @@
+# Lingkungan Virtual Python
+venv/
+.venv/
+env/
+ENV/
+
+# Cache Python dan Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Bobot Model AI dan Berkas Biner Besar
+models/*.pt
+models/*.onnx
+models/*.engine
+*.pt
+*.onnx
+!models/.gitkeep
+
+# Hasil Rekaman, Tangkap Layar, dan Dataset Uji Lokal
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+output/
+runs/
+
+# Konfigurasi Rahasia Lokal
+.env
+.env.local
+
+# Editor, IDE, dan Sistem Operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
