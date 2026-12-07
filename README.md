@@ -12,26 +12,26 @@ Sistem ini memisahkan proses pembacaan kamera dan analisis kecerdasan buatan aga
 
 ## Cara Menjalankan
 
-2. Buat dan aktifkan lingkungan virtual Python pada direktori utama proyek.
+1. Buat dan aktifkan lingkungan virtual Python pada direktori utama proyek.
 
 ```powershell
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
-3. Pasang seluruh pustaka yang dibutuhkan dari berkas `requirements.txt`.
+2. Pasang seluruh pustaka yang dibutuhkan dari berkas `requirements.txt`.
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-4. Unduh dan ekspor bobot model YOLOv8n ke format ONNX agar tersimpan di dalam folder `models/`.
+3. Unduh dan ekspor bobot model YOLOv8n ke format ONNX agar tersimpan di dalam folder `models/`.
 
 ```powershell
 python -m scripts.export_model
 ```
 
-5. Jalankan program utama untuk membuka jendela deteksi kamera, lalu tekan tombol `q` pada papan ketik untuk menutup aplikasi.
+4. Jalankan program utama untuk membuka jendela deteksi kamera, lalu tekan tombol `q` pada papan ketik untuk menutup aplikasi.
 
 ```powershell
 python main.py
